@@ -1,0 +1,45 @@
+body{
+    text-align: center;
+    background:linear-gradient(to top, rgb(22, 103, 157), hsl(0, 0%, 78%));
+    background-attachment: fixed;
+   
+}
+#myButton{
+    font-size: 70px;
+    border-radius: 5px;
+    border: 2px solid black;
+    padding: 5px 25px;
+    cursor:help;
+}
+.Labels{
+  font-size:40px;
+
+display: flex;
+justify-content: space-evenly;
+position: relative;
+top: 80px;
+
+}
+#label1{
+    background-color: rgb(240, 30, 30);
+    border: 2px solid black;
+    width: 50px;
+    margin: 0 auto;
+  
+}
+#label2{
+    background-color: blue;
+    border: 2px solid black;
+    width: 50px;
+    margin: 0 auto;
+
+}
+#label3{
+    background-color: greenyellow;
+    border: 2px solid black;
+    width: 50px;
+    margin: 0 auto;
+}
+#myButton:hover{
+    background-color: hsl(214, 100%, 49%);
+}
